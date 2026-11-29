@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUMBLEWORKS — Physics Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <header id="hud">
+    <div class="brand">TUMBLE<span>WORKS</span></div>
+    <div class="challenges" id="challenges">
+      <button data-challenge="free" class="active">Free Play</button>
+      <button data-challenge="tower">Topple Tower</button>
+      <button data-challenge="bridge">Bridge Gap</button>
+      <button data-challenge="star">Reach the Star</button>
+    </div>
+    <div class="stats">
+      <span id="score">Score 0</span>
+      <span id="parts">Parts 0</span>
+      <span id="clock">00:00</span>
+    </div>
+  </header>
+  <div id="banner" class="hidden"></div>
+  <div id="hint">Drag parts to build &middot; Grab tool to fling &middot; 1&ndash;8 tools &middot; Space pause &middot; R reset</div>
+  <footer id="toolbar">
+    <div class="tools" id="tools">
+      <button data-tool="grab" class="active" title="Grab &amp; fling parts (1)">&#9995; Grab</button>
+      <button data-tool="ball" title="Bouncy rubber ball (2)">&#9679; Ball</button>
+      <button data-tool="crate" title="Wooden crate (3)">&#9634; Crate</button>
+      <button data-tool="plank" title="Wooden plank, drag to size (4)">&#8213; Plank</button>
+      <button data-tool="wheel" title="Steel wheel, rolls far (5)">&#9719; Wheel</button>
+      <button data-tool="sand" title="Pour sand (6)">&#8756; Sand</button>
+      <button data-tool="bomb" title="Bomb, explodes on impact (7)">&#9679; Bomb</button>
+      <button data-tool="erase" title="Erase parts (8)">&#10005; Erase</button>
+    </div>
+    <div class="controls">
+      <button id="gravityBtn" title="Toggle gravity (G)">&#127758; Earth</button>
+      <button id="windBtn" title="Toggle wind (W)">&#127788; Wind off</button>
+      <button id="pauseBtn" title="Pause (Space)">&#10074;&#10074; Pause</button>
+      <button id="resetBtn" title="Reset scene (R)">&#8635; Reset</button>
+      <button id="soundBtn" title="Toggle sound (M)">&#128266; Sound</button>
+    </div>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
